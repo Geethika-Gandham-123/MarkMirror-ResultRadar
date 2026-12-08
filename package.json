@@ -1,0 +1,16 @@
+{
+  "name": "markmirror-resultradar",
+  "version": "1.0.0",
+  "description": "Exam result analytics dashboard",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "express": "^4.22.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
